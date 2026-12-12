@@ -124,13 +124,17 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 ## 🤝 Conversemos
 
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre-veltrix.svg" width="100%" alt="Yerko Barrera Pantoja · YB Veltrix Solutions · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre-veltrix.svg" width="100%" alt="YB Veltrix Solutions · Ir al portafolio" /></a>
 </p>
 
+| 🧭 Explorar | 🧩 Qué construyo | 🤝 Conectemos |
+| :--- | :--- | :--- |
+| [Proyectos](#-proyectos-del-portafolio) | [Desarrollo web](https://veltrix.bpyerko.workers.dev/servicios) | [GitHub](https://github.com/koyarxs) |
+| [Mi stack](#-stack-tecnológico) | [Sistemas a medida](https://veltrix.bpyerko.workers.dev/servicios) | [LinkedIn](https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/) |
+| [Sobre mí](#hola-soy-yerko-) | [Integraciones y APIs](#-cómo-trabajo) | [Instagram](https://www.instagram.com/k0yarxs/) |
+| [Trayectoria](#-trayectoria-y-formación) | [Soluciones SaaS](#-proyectos-del-portafolio) | [Contacto](https://veltrix.bpyerko.workers.dev/contacto) |
+
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><strong>🌐 Portafolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://veltrix.bpyerko.workers.dev/contacto"><strong>✉️ Contacto</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/"><img src="./assets/overview/social-linkedin.svg" width="20" height="20" alt="" /> <strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/koyarxs"><img src="./assets/overview/social-github.svg" width="20" height="20" alt="" /> <strong>GitHub</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/k0yarxs/"><img src="./assets/overview/social-instagram.svg" width="20" height="20" alt="" /> <strong>Instagram</strong></a>
+  <strong>Yerko Andrés Barrera Pantoja · YB Veltrix Solutions</strong><br />
+  Valparaíso, Chile · Desarrollo de software
 </p>
