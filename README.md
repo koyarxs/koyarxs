@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/portada-animada.svg" width="100%" alt="Yerko Barrera · Desarrollador Full Stack · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/portada-full-stack.png" width="100%" alt="Yerko Barrera · Desarrollador Full Stack · Abrir portafolio" /></a>
 </p>
 
 <p align="right">
@@ -126,7 +126,7 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 Si quieres conversar sobre un proyecto web, una API o una colaboración técnica, puedes escribirme desde el formulario del portafolio o conectar conmigo en LinkedIn.
 
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/pie-veltrix.svg" width="100%" alt="Conversemos · YB Veltrix Solutions · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre.webp" width="100%" alt="Conversemos · YB Veltrix Solutions · Abrir portafolio" /></a>
 </p>
 
 <p align="center">

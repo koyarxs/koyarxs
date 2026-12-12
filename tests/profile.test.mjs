@@ -46,7 +46,7 @@ test('Developer World assets have accessible titles, viewBoxes and reduced motio
 test('README presents Yerko and scopes the activity metrics', async () => {
   const readme = await readFile('README.md', 'utf8');
   assert.match(readme, /<p align="right">[\s\S]*?social-linkedin\.svg[\s\S]*?social-github\.svg[\s\S]*?instagram\.com\/k0yarxs\/[\s\S]*?social-instagram\.svg[\s\S]*?<\/p>/);
-  assert.match(readme, /^<p align="center">\s+<a href="https:\/\/veltrix\.bpyerko\.workers\.dev\/"><img src="\.\/assets\/overview\/portada-animada\.svg"/);
+  assert.match(readme, /^<p align="center">\s+<a href="https:\/\/veltrix\.bpyerko\.workers\.dev\/"><img src="\.\/assets\/overview\/portada-full-stack\.png"/);
   assert.match(readme, /Bases de datos.*Selenium.*FlyMaster/s);
   assert.match(readme, /## Hola, soy Yerko/);
   assert.doesNotMatch(readme, /Overview-Yerko/);
@@ -62,7 +62,7 @@ test('README presents Yerko and scopes the activity metrics', async () => {
   assert.match(readme, /Commits públicos \| Contribuciones visibles/);
   assert.match(readme, /23 de noviembre de 2026/);
   assert.match(readme, /<summary>Ver los meses con actividad registrada<\/summary>/);
-  assert.doesNotMatch(readme, /assets\/overview\/(?:cabecera|cierre)\.webp/);
+  assert.doesNotMatch(readme, /assets\/overview\/cabecera\.webp/);
   assert.doesNotMatch(readme, /Senior Developer|certificado en AWS|experto en Kubernetes|\d+ años como developer/i);
 });
 test('the workflow is explicitly illustrative and supports reduced motion',async()=>{
