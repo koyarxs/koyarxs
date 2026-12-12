@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/overview/cabecera.webp" width="100%" alt="Yerko Barrera Pantoja, Full Stack Developer" />
-</p>
 
 ## Hola, soy Yerko
 
