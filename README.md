@@ -123,21 +123,14 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 
 ## 🤝 Conversemos
 
-Si quieres conversar sobre un proyecto web, una API o una colaboración técnica, puedes escribirme desde el formulario del portafolio o conectar conmigo en LinkedIn.
-
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre.webp" width="100%" alt="Conversemos · YB Veltrix Solutions · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre-veltrix.svg" width="100%" alt="Yerko Barrera Pantoja · YB Veltrix Solutions · Abrir portafolio" /></a>
 </p>
 
 <p align="center">
-  <strong>Yerko Andrés Barrera Pantoja</strong><br />
-  Ingeniero en Computación e Informática · Valparaíso, Chile
-</p>
-
-<p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/">🌐 Portafolio</a>
-  · <a href="https://veltrix.bpyerko.workers.dev/contacto">✉️ Contacto</a>
-  · <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/">LinkedIn</a>
-  · <a href="https://github.com/koyarxs">GitHub</a>
-  · <a href="https://www.instagram.com/k0yarxs/">Instagram</a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><strong>🌐 Portafolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://veltrix.bpyerko.workers.dev/contacto"><strong>✉️ Contacto</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/"><img src="./assets/overview/social-linkedin.svg" width="20" height="20" alt="" /> <strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/koyarxs"><img src="./assets/overview/social-github.svg" width="20" height="20" alt="" /> <strong>GitHub</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/k0yarxs/"><img src="./assets/overview/social-instagram.svg" width="20" height="20" alt="" /> <strong>Instagram</strong></a>
 </p>
