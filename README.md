@@ -1,5 +1,13 @@
+<p align="right">
+  <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/"><img src="./assets/overview/social-linkedin.svg" height="30" width="30" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/koyarxs"><img src="./assets/overview/social-github.svg" height="30" width="30" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/k0yarxs/"><img src="./assets/overview/social-instagram.svg" height="30" width="30" alt="Instagram · @k0yarxs" /></a>
+</p>
+
 <p align="center">
-  <img src="./assets/overview/cabecera.webp" width="100%" alt="Yerko Andrés Barrera Pantoja · YB Veltrix Solutions" />
+  <img src="./assets/overview/avatar-yerko.svg" width="168" height="168" alt="Rostro animado de Yerko Barrera con lentes" />
 </p>
 
 ## Hola, soy Yerko 👋
@@ -96,11 +104,6 @@ Con **Angular** y **MongoDB** sigo ganando experiencia fuera de mi stack princip
 | [FraudShield](https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026) | MVP académico para clasificar riesgo con datos simulados. Sus resultados indican riesgo y no confirman fraude. |
 | [Pawly](https://github.com/koyarxs/Project-03-Pawly-Octubre-2026) | Proyecto en etapa inicial con frontend en Next.js y evolución Full Stack planificada. |
 
-<p>
-  <a href="https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026"><img src="./assets/projects/fraudshield.webp" width="260" alt="Vista de FraudShield" /></a>
-  <a href="https://github.com/koyarxs/Project-03-Pawly-Octubre-2026"><img src="./assets/projects/pawly.webp" width="260" alt="Vista de Pawly" /></a>
-</p>
-
 ## 📈 Actividad en GitHub
 
 En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
@@ -136,9 +139,3 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 </details>
 
 [Calendario de GitHub](https://github.com/koyarxs?tab=overview#contributions) · [Repositorios públicos](https://github.com/koyarxs?tab=repositories)
-
----
-
-<p align="center">
-  <img src="./assets/overview/cierre.webp" width="100%" alt="Yerko Barrera Pantoja · YB Veltrix Solutions · Soluciones digitales, productos SaaS y proyectos con impacto real" />
-</p>

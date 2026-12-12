@@ -16,7 +16,7 @@ test('SVG assets do not execute code or load external resources',async()=>{
 test('static assets load locally and remain within the profile budget',async()=>{
   const readme=await readFile('README.md','utf8');
   const paths = new Set([...readme.matchAll(/assets\/[a-z\d/.-]+\.(?:svg|webp)/gi)].map(([path]) => path));
-  assert.ok(paths.size >= 18, 'Both banners and the stack icons must be local');
+  assert.ok(paths.size >= 18, 'Avatar, social icons and the stack icons must be local');
   let bytes = 0;
   for (const path of paths) {
     const asset = await stat(path);
@@ -44,7 +44,8 @@ test('Developer World assets have accessible titles, viewBoxes and reduced motio
 });
 test('README presents Yerko and scopes the activity metrics', async () => {
   const readme = await readFile('README.md', 'utf8');
-  assert.match(readme, /^<p align="center">\s+<img src="\.\/assets\/overview\/cabecera\.webp"/);
+  assert.match(readme, /^<p align="right">[\s\S]*?social-linkedin\.svg[\s\S]*?social-github\.svg[\s\S]*?instagram\.com\/k0yarxs\/[\s\S]*?social-instagram\.svg[\s\S]*?<\/p>/);
+  assert.match(readme, /<p align="center">\s+<img src="\.\/assets\/overview\/avatar-yerko\.svg"/);
   assert.match(readme, /## Hola, soy Yerko/);
   assert.doesNotMatch(readme, /Overview-Yerko/);
   assert.match(readme, /width="40" height="40"/);
@@ -59,7 +60,7 @@ test('README presents Yerko and scopes the activity metrics', async () => {
   assert.match(readme, /Commits públicos \| Contribuciones visibles/);
   assert.match(readme, /23 de noviembre de 2026/);
   assert.match(readme, /<summary>Ver los meses con actividad registrada<\/summary>/);
-  assert.match(readme, /<img src="\.\/assets\/overview\/cierre\.webp"[^>]+>\s*<\/p>\s*$/);
+  assert.doesNotMatch(readme, /assets\/overview\/(?:cabecera|cierre)\.webp/);
   assert.doesNotMatch(readme, /Senior Developer|certificado en AWS|experto en Kubernetes|\d+ años como developer/i);
 });
 test('the workflow is explicitly illustrative and supports reduced motion',async()=>{
