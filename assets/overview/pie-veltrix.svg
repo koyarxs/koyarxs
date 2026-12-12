@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="title desc">
+<title id="title">Conversemos · YB Veltrix Solutions</title><desc id="desc">Cierre de perfil de Yerko Barrera, Valparaíso, Chile.</desc>
+<rect width="960" height="220" rx="24" fill="#101f3f"/>
+<path d="M0 166Q220 115 411 170T960 147V220H0Z" fill="#19345a"/>
+<path d="M0 189Q220 150 410 193T960 177V220H0Z" fill="#244777"/>
+<rect x="16" y="16" width="928" height="188" rx="17" fill="none" stroke="#42648f"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="480" y="55" fill="#a9cdfd" font-size="17" font-weight="700" letter-spacing="3">YB VELTRIX SOLUTIONS</text>
+<text x="480" y="110" fill="#fff" font-size="48" font-weight="750">Conversemos</text>
+<text x="480" y="147" fill="#d4e4fb" font-size="23">Proyectos web · APIs · Colaboración técnica</text>
+<text x="480" y="188" fill="#dceaff" font-size="17">Yerko Andrés Barrera Pantoja · Valparaíso, Chile</text>
+</g></svg>

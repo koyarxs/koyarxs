@@ -45,7 +45,7 @@ test('Developer World assets have accessible titles, viewBoxes and reduced motio
 test('README presents Yerko and scopes the activity metrics', async () => {
   const readme = await readFile('README.md', 'utf8');
   assert.match(readme, /<p align="right">[\s\S]*?social-linkedin\.svg[\s\S]*?social-github\.svg[\s\S]*?instagram\.com\/k0yarxs\/[\s\S]*?social-instagram\.svg[\s\S]*?<\/p>/);
-  assert.match(readme, /^<p align="center">\s+<a href="https:\/\/veltrix\.bpyerko\.workers\.dev\/"><img src="\.\/assets\/overview\/portada-full-stack\.png"/);
+  assert.match(readme, /^<p align="center">\s+<a href="https:\/\/veltrix\.bpyerko\.workers\.dev\/"><img src="\.\/assets\/overview\/portada-animada\.svg"/);
   assert.match(readme, /Bases de datos.*Selenium.*FlyMaster/s);
   assert.match(readme, /## Hola, soy Yerko/);
   assert.doesNotMatch(readme, /Overview-Yerko/);

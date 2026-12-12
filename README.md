@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/portada-full-stack.png" width="100%" alt="Yerko Barrera · Desarrollador Full Stack · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/portada-animada.svg" width="100%" alt="Yerko Barrera · Desarrollador Full Stack · Abrir portafolio" /></a>
 </p>
 
 <p align="right">
@@ -60,14 +60,14 @@ Mi stack principal es **React, Next.js, TypeScript, NestJS y PostgreSQL**. Estas
 
 ## 🚀 Proyectos del portafolio
 
-| Proyecto | Contexto y estado | Mi trabajo |
-| --- | --- | --- |
-| <img src="./assets/projects/veltrix-footer-logo.webp" alt="" width="42" height="42" /> [Portafolio Profesional](https://veltrix.bpyerko.workers.dev/) · [Código](https://github.com/koyarxs/Project-06-Portafolio-Noviembre-2026) | Personal · Publicado | Portafolio y contacto profesional de YB Veltrix Solutions con Next.js, NestJS y PostgreSQL. |
-| <img src="./assets/projects/porvenir-logo.png" alt="" width="42" height="42" /> [Pawly / Clínica Veterinaria Porvenir](https://github.com/koyarxs/Project-03-Pawly-Octubre-2026) | Personal · En desarrollo | Reservas, agenda y gestión veterinaria. Frontend Next.js y evolución Full Stack planificada. |
-| <img src="./assets/projects/zenvik-logo.png" alt="" width="42" height="42" /> [Zenvik](https://github.com/koyarxs/Project-05-Zenvik-Octubre-2026) | Personal · En desarrollo | Gestión de trabajadores, turnos y permisos con Next.js, Django REST y PostgreSQL. |
-| <img src="./assets/projects/fraudshield-logo.png" alt="" width="42" height="42" /> [FraudShield](https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026) | Académico · MVP completado | Clasificación de riesgo sobre datos simulados; los resultados no confirman fraude. |
-| <img src="./assets/projects/falta-uno-logo.png" alt="" width="42" height="42" /> [Sale Pichanga / Falta Uno](https://github.com/koyarxs/Project-04-Sale-Pichanga-Diciembre-2026) | Colaborativo · En desarrollo | Mi aporte Y01–Y04 incluye PostgreSQL en Docker, autenticación, encuentros, postulaciones, cupos y pruebas de concurrencia. |
-| <img src="./assets/projects/flymaster-site-mark.webp" alt="" width="42" height="42" /> [FlyMaster](https://flymaster.cl/) | Cliente · Completado | Sitio web de servicios con drones y cursos de operación. |
+| Marca | Proyecto | Contexto y estado | Mi trabajo |
+| :---: | --- | --- | --- |
+| <img src="./assets/projects/veltrix-footer-logo.webp" alt="" width="64" /> | [Portafolio Profesional](https://veltrix.bpyerko.workers.dev/) · [Código](https://github.com/koyarxs/Project-06-Portafolio-Noviembre-2026) | Personal · Publicado | Portafolio y contacto profesional de YB Veltrix Solutions con Next.js, NestJS y PostgreSQL. |
+| <img src="./assets/projects/porvenir-logo.png" alt="" width="64" /> | [Pawly / Clínica Veterinaria Porvenir](https://github.com/koyarxs/Project-03-Pawly-Octubre-2026) | Personal · En desarrollo | Reservas, agenda y gestión veterinaria. Frontend Next.js y evolución Full Stack planificada. |
+| <img src="./assets/projects/zenvik-logo.png" alt="" width="64" /> | [Zenvik](https://github.com/koyarxs/Project-05-Zenvik-Octubre-2026) | Personal · En desarrollo | Gestión de trabajadores, turnos y permisos con Next.js, Django REST y PostgreSQL. |
+| <img src="./assets/projects/fraudshield-logo.png" alt="" width="64" /> | [FraudShield](https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026) | Académico · MVP completado | Clasificación de riesgo sobre datos simulados; los resultados no confirman fraude. |
+| <img src="./assets/projects/falta-uno-logo.png" alt="" width="64" /> | [Sale Pichanga / Falta Uno](https://github.com/koyarxs/Project-04-Sale-Pichanga-Diciembre-2026) | Colaborativo · En desarrollo | Mi aporte Y01–Y04 incluye PostgreSQL en Docker, autenticación, encuentros, postulaciones, cupos y pruebas de concurrencia. |
+| <img src="./assets/projects/flymaster-site-mark.webp" alt="" width="64" /> | [FlyMaster](https://flymaster.cl/) | Cliente · Completado | Sitio web de servicios con drones y cursos de operación. |
 
 ## 🧭 Cómo trabajo
 
@@ -126,7 +126,7 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 Si quieres conversar sobre un proyecto web, una API o una colaboración técnica, puedes escribirme desde el formulario del portafolio o conectar conmigo en LinkedIn.
 
 <p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/projects/veltrix-footer-logo.webp" width="155" alt="YB Veltrix Solutions · Abrir portafolio" /></a>
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/pie-veltrix.svg" width="100%" alt="Conversemos · YB Veltrix Solutions · Abrir portafolio" /></a>
 </p>
 
 <p align="center">

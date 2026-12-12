@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Yerko Barrera · Desarrollador Full Stack</title><desc id="desc">Portada con rostro con lentes, movimiento suave y un título que se escribe progresivamente.</desc>
+<style>
+.title,.name,.stack{font-family:system-ui,sans-serif;text-anchor:middle}.title{font-weight:800;font-size:52px;fill:#122144}.name{font-size:25px;font-weight:650;fill:#203e70}.stack{font-size:17px;fill:#c4d8fa}
+.typing{clip-path:inset(0 0 0 0);animation:typing 4.8s steps(25,end) .45s both}.float{animation:float 6s ease-in-out infinite}.eyes{transform-origin:0 99px;animation:blink 6s ease-in-out infinite}
+@keyframes typing{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.12)}}
+@media(prefers-reduced-motion:reduce){.typing,.float,.eyes{animation:none}}
+</style>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fafbff"/></linearGradient></defs>
+<rect width="960" height="390" rx="23" fill="url(#paper)"/>
+<path d="M0 235Q190 226 356 291T632 287Q825 216 960 243V390H0Z" fill="#adc6f1"/>
+<path d="M0 259Q180 236 355 309T664 305Q813 245 960 268V390H0Z" fill="#244777"/>
+<path d="M0 302Q178 257 352 326T642 323Q824 276 960 310V390H0Z" fill="#101f3f"/>
+<path d="M40 78h105m670 0h105" stroke="#537cbb" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(151 43)"><g class="typing"><text class="title" x="329" y="54" textLength="650" lengthAdjust="spacingAndGlyphs">Desarrollador <tspan fill="#1857cf">Full Stack</tspan></text></g></g>
+<text class="name" x="480" y="136">Yerko Andrés Barrera Pantoja</text>
+<g transform="translate(480 235)"><g class="float"><circle r="83" fill="#f6f9ff" stroke="#81a7e7" stroke-width="3"/><g transform="translate(-257 -83)"><path d="M220 86c-10-3-12 20-1 24m74-24c10-3 12 20 1 24" fill="#d99973"/><path d="M220 69c0-23 74-25 74 0v35c0 26-21 43-37 43s-37-17-37-43Z" fill="#e8ae88"/><path d="M220 103c-10-12-15-32-9-46-4-11 5-22 16-23 5-11 18-14 29-10 11-7 24-2 29 6 13-1 24 11 23 22 8 12 3 28-2 37l-11 14-2-30c-12 2-14-11-24-12-9 12-24 5-32 14-5-4-13-4-14 4Z" fill="#29232b"/><path d="M222 58c2-12 17-18 27-13m-13 17c6-14 24-21 36-12m-15 14c7-9 20-7 26-1M227 83q9-7 19-1m22 0q11-6 19 1" fill="none" stroke="#66504a" stroke-width="2.5" stroke-linecap="round"/><g class="eyes"><ellipse cx="237" cy="99" rx="7" ry="4.7" fill="#fff4e8"/><ellipse cx="277" cy="99" rx="7" ry="4.7" fill="#fff4e8"/><circle cx="237" cy="99" r="3" fill="#3a2929"/><circle cx="277" cy="99" r="3" fill="#3a2929"/></g><path d="m257 105-2 10h4" fill="none" stroke="#af7057" stroke-linecap="round"/><path d="M245 122q12 6 24 0-12 20-24 0Z" fill="#623a36"/><path d="M248 124q9 3 18 0l-4 5h-10Z" fill="#fff4e8"/><g fill="#e5f4ff" fill-opacity=".12" stroke="#142235" stroke-width="3.5"><rect x="222" y="88" width="29" height="20" rx="5.5"/><rect x="263" y="88" width="29" height="20" rx="5.5"/><path d="M251 94q6-4 12 0m-45-6 4 4m70 0 5-4"/></g><path d="M228 92h10m31 0h10" stroke="#edf9ff" stroke-width="2" stroke-linecap="round"/></g></g></g>
+<text class="stack" x="480" y="365">React · Next.js · NestJS · PostgreSQL</text>
+</svg>
