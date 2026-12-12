@@ -15,8 +15,8 @@ test('SVG assets do not execute code or load external resources',async()=>{
 });
 test('static assets load locally and remain within the profile budget',async()=>{
   const readme=await readFile('README.md','utf8');
-  const paths = new Set([...readme.matchAll(/assets\/[a-z\d/.-]+\.(?:svg|webp)/gi)].map(([path]) => path));
-  assert.ok(paths.size >= 18, 'Avatar, social icons and the stack icons must be local');
+  const paths = new Set([...readme.matchAll(/assets\/[a-z\d/.-]+\.(?:svg|webp|png)/gi)].map(([path]) => path));
+  assert.ok(paths.size >= 18, 'Cover, social icons and stack icons must be local');
   let bytes = 0;
   for (const path of paths) {
     const asset = await stat(path);
@@ -44,11 +44,12 @@ test('Developer World assets have accessible titles, viewBoxes and reduced motio
 });
 test('README presents Yerko and scopes the activity metrics', async () => {
   const readme = await readFile('README.md', 'utf8');
-  assert.match(readme, /^<p align="right">[\s\S]*?social-linkedin\.svg[\s\S]*?social-github\.svg[\s\S]*?instagram\.com\/k0yarxs\/[\s\S]*?social-instagram\.svg[\s\S]*?<\/p>/);
-  assert.match(readme, /<p align="center">\s+<img src="\.\/assets\/overview\/avatar-yerko\.svg"/);
+  assert.match(readme, /<p align="right">[\s\S]*?social-linkedin\.svg[\s\S]*?social-github\.svg[\s\S]*?instagram\.com\/k0yarxs\/[\s\S]*?social-instagram\.svg[\s\S]*?<\/p>/);
+  assert.match(readme, /^<p align="center">\s+<a href="https:\/\/veltrix\.bpyerko\.workers\.dev\/"><img src="\.\/assets\/overview\/portada-full-stack\.png"/);
+  assert.match(readme, /Bases de datos.*Selenium.*FlyMaster/s);
   assert.match(readme, /## Hola, soy Yerko/);
   assert.doesNotMatch(readme, /Overview-Yerko/);
-  assert.match(readme, /width="40" height="40"/);
+  assert.match(readme, /width="22" height="22"/);
   assert.doesNotMatch(readme, /assets\/overview\/(?:programando|trayectoria|stack-animado|pruebas|proyectos-animados|despliegue|actividad-animada)\.svg/);
   assert.match(readme, /Grupo Belator/);
   assert.match(readme, /Universidad Andrés Bello/);

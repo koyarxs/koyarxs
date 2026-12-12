@@ -1,13 +1,14 @@
+<p align="center">
+  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/portada-full-stack.png" width="100%" alt="Yerko Barrera · Desarrollador Full Stack · Abrir portafolio" /></a>
+</p>
+
 <p align="right">
+  <a href="https://veltrix.bpyerko.workers.dev/"><strong>🌐 Portafolio</strong></a> &nbsp;
   <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/"><img src="./assets/overview/social-linkedin.svg" height="30" width="30" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://github.com/koyarxs"><img src="./assets/overview/social-github.svg" height="30" width="30" alt="GitHub" /></a>
   &nbsp;
   <a href="https://www.instagram.com/k0yarxs/"><img src="./assets/overview/social-instagram.svg" height="30" width="30" alt="Instagram · @k0yarxs" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/overview/avatar-yerko.svg" width="168" height="168" alt="Rostro animado de Yerko Barrera con lentes" />
 </p>
 
 ## Hola, soy Yerko 👋
@@ -35,55 +36,18 @@ Soy Yerko Andrés Barrera Pantoja, licenciado en Ingeniería por la Universidad 
 
 ## 🧰 Stack tecnológico
 
-### Mi stack principal
+Mi stack principal es **React, Next.js, TypeScript, NestJS y PostgreSQL**. Estas son las tecnologías y herramientas que uso o he aplicado según el proyecto.
 
-**Frontend**
-
-<p>
-  <img src="./assets/overview/react.svg" width="40" height="40" alt="" /> &nbsp;<strong>React</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/nextjs.svg" width="40" height="40" alt="" /> &nbsp;<strong>Next.js</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/typescript.svg" width="40" height="40" alt="" /> &nbsp;<strong>TypeScript</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/tailwindcss.svg" width="40" height="40" alt="" /> &nbsp;<strong>Tailwind CSS</strong>
-</p>
-
-**Backend**
-
-<p>
-  <img src="./assets/overview/nodejs.svg" width="40" height="40" alt="" /> &nbsp;<strong>Node.js</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/nestjs.svg" width="40" height="40" alt="" /> &nbsp;<strong>NestJS</strong>
-</p>
-
-**Datos**
-
-<p>
-  <img src="./assets/overview/postgresql.svg" width="40" height="40" alt="" /> &nbsp;<strong>PostgreSQL</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/prisma.svg" width="40" height="40" alt="" /> &nbsp;<strong>Prisma ORM</strong>
-</p>
-
-**Entornos locales y pruebas**
-
-<p>
-  <img src="./assets/overview/docker.svg" width="40" height="40" alt="" /> &nbsp;<strong>Docker</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/jest.svg" width="40" height="40" alt="" /> &nbsp;<strong>Jest</strong> &nbsp;&nbsp;
-</p>
-
-### Herramientas en aplicación
-
-<p>
-  <img src="./assets/overview/angular.svg" width="40" height="40" alt="" /> &nbsp;<strong>Angular</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/mongodb.svg" width="40" height="40" alt="" /> &nbsp;<strong>MongoDB</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/githubactions.svg" width="40" height="40" alt="" /> &nbsp;<strong>GitHub Actions</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/playwright.svg" width="40" height="40" alt="" /> &nbsp;<strong>Playwright</strong>
-</p>
-
-Con **Angular** y **MongoDB** sigo ganando experiencia fuera de mi stack principal. Uso **GitHub Actions** y **Playwright** para ampliar la automatización y las pruebas de navegador.
-
-**Publicación web**
-
-<p>
-  <img src="./assets/overview/cloudflare.svg" width="40" height="40" alt="" /> &nbsp;<strong>Cloudflare</strong> &nbsp;&nbsp;
-  <img src="./assets/overview/netlify.svg" width="40" height="40" alt="" /> &nbsp;<strong>Netlify</strong>
-</p>
+| Área | Tecnologías y herramientas |
+| --- | --- |
+| 🎨 Frontend | <img src="./assets/portfolio-stack/react.svg" width="22" height="22" alt="" /> React · <img src="./assets/portfolio-stack/nextjs.svg" width="22" height="22" alt="" /> Next.js · <img src="./assets/portfolio-stack/angular.svg" width="22" height="22" alt="" /> Angular · <img src="./assets/portfolio-stack/typescript.svg" width="22" height="22" alt="" /> TypeScript · <img src="./assets/portfolio-stack/javascript.svg" width="22" height="22" alt="" /> JavaScript · <img src="./assets/portfolio-stack/tailwindcss.svg" width="22" height="22" alt="" /> Tailwind CSS |
+| ⚙️ Backend | <img src="./assets/portfolio-stack/nodejs.svg" width="22" height="22" alt="" /> Node.js · <img src="./assets/portfolio-stack/nestjs.svg" width="22" height="22" alt="" /> NestJS · <img src="./assets/portfolio-stack/express.svg" width="22" height="22" alt="" /> Express · <img src="./assets/portfolio-stack/python.svg" width="22" height="22" alt="" /> Python · <img src="./assets/portfolio-stack/django.svg" width="22" height="22" alt="" /> Django REST · <img src="./assets/portfolio-stack/rest-api.svg" width="22" height="22" alt="" /> APIs REST |
+| 🗄️ Bases de datos | <img src="./assets/portfolio-stack/postgresql.svg" width="22" height="22" alt="" /> PostgreSQL · <img src="./assets/portfolio-stack/mongodb.svg" width="22" height="22" alt="" /> MongoDB · <img src="./assets/portfolio-stack/prisma.svg" width="22" height="22" alt="" /> Prisma ORM |
+| 🧪 Pruebas | <img src="./assets/portfolio-stack/jest.svg" width="22" height="22" alt="" /> Jest · <img src="./assets/portfolio-stack/vitest.svg" width="22" height="22" alt="" /> Vitest · <img src="./assets/portfolio-stack/playwright.svg" width="22" height="22" alt="" /> Playwright · <img src="./assets/portfolio-stack/selenium.svg" width="22" height="22" alt="" /> Selenium · <img src="./assets/portfolio-stack/pipeline.svg" width="22" height="22" alt="" /> Pruebas E2E |
+| 🐳 DevOps | <img src="./assets/portfolio-stack/docker.svg" width="22" height="22" alt="" /> Docker · <img src="./assets/portfolio-stack/docker.svg" width="22" height="22" alt="" /> Docker Compose · <img src="./assets/portfolio-stack/githubactions.svg" width="22" height="22" alt="" /> GitHub Actions · <img src="./assets/portfolio-stack/pipeline.svg" width="22" height="22" alt="" /> CI/CD |
+| 🔐 Seguridad | <img src="./assets/portfolio-stack/jwt.svg" width="22" height="22" alt="" /> JWT · <img src="./assets/portfolio-stack/access-control.svg" width="22" height="22" alt="" /> RBAC · <img src="./assets/portfolio-stack/security.svg" width="22" height="22" alt="" /> OWASP · <img src="./assets/portfolio-stack/security.svg" width="22" height="22" alt="" /> CSRF |
+| 🛠️ Herramientas | <img src="./assets/portfolio-stack/vscode.svg" width="22" height="22" alt="" /> Visual Studio Code · <img src="./assets/portfolio-stack/git.svg" width="22" height="22" alt="" /> Git · <img src="./assets/portfolio-stack/github.svg" width="22" height="22" alt="" /> GitHub |
+| ☁️ Nube | <img src="./assets/portfolio-stack/cloudflare.svg" width="22" height="22" alt="" /> Cloudflare · <img src="./assets/portfolio-stack/netlify.svg" width="22" height="22" alt="" /> Netlify |
 
 ## 📚 Qué estoy aprendiendo
 
@@ -94,15 +58,16 @@ Con **Angular** y **MongoDB** sigo ganando experiencia fuera de mi stack princip
 | Seguridad de aplicaciones | Sesiones, autorización por recurso, CSRF y principios de OWASP | Modelado de amenazas, revisiones de seguridad y endurecimiento de despliegues |
 | Desarrollo móvil | Fundamentos de React Native | Navegación, integración con APIs y publicación de una aplicación móvil |
 
-## 🚀 Proyectos seleccionados
+## 🚀 Proyectos del portafolio
 
-| Proyecto | Enfoque |
-| --- | --- |
-| [Sale Pichanga](https://github.com/koyarxs/Project-04-Sale-Pichanga-Diciembre-2026) | Mi aporte Y01–Y04 incluye el backend NestJS, PostgreSQL en Docker, autenticación, encuentros, postulaciones, control de cupos y pruebas de concurrencia. |
-| [Portafolio profesional](https://github.com/koyarxs/Project-06-Portafolio-Noviembre-2026) | Portafolio con Next.js, NestJS y PostgreSQL. El sitio público está en Cloudflare Workers. |
-| [Zenvik](https://github.com/koyarxs/Project-05-Zenvik-Octubre-2026) | Interfaces web y servicios de backend con Next.js y Django REST. |
-| [FraudShield](https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026) | MVP académico para clasificar riesgo con datos simulados. Sus resultados indican riesgo y no confirman fraude. |
-| [Pawly](https://github.com/koyarxs/Project-03-Pawly-Octubre-2026) | Proyecto en etapa inicial con frontend en Next.js y evolución Full Stack planificada. |
+| Proyecto | Contexto y estado | Mi trabajo |
+| --- | --- | --- |
+| [Portafolio Profesional](https://veltrix.bpyerko.workers.dev/) · [Código](https://github.com/koyarxs/Project-06-Portafolio-Noviembre-2026) | Personal · Publicado | Portafolio y contacto profesional de YB Veltrix Solutions con Next.js, NestJS y PostgreSQL. |
+| [Pawly / Clínica Veterinaria Porvenir](https://github.com/koyarxs/Project-03-Pawly-Octubre-2026) | Personal · En desarrollo | Reservas, agenda y gestión veterinaria. Frontend Next.js y evolución Full Stack planificada. |
+| [Zenvik](https://github.com/koyarxs/Project-05-Zenvik-Octubre-2026) | Personal · En desarrollo | Gestión de trabajadores, turnos y permisos con Next.js, Django REST y PostgreSQL. |
+| [FraudShield](https://github.com/koyarxs/Project-01-FraudShield-Septiembre-2026) | Académico · MVP completado | Clasificación de riesgo sobre datos simulados; los resultados no confirman fraude. |
+| [Sale Pichanga / Falta Uno](https://github.com/koyarxs/Project-04-Sale-Pichanga-Diciembre-2026) | Colaborativo · En desarrollo | Mi aporte Y01–Y04 incluye PostgreSQL en Docker, autenticación, encuentros, postulaciones, cupos y pruebas de concurrencia. |
+| [FlyMaster](https://flymaster.cl/) | Cliente · Completado | Sitio web de servicios con drones y cursos de operación. |
 
 ## 📈 Actividad en GitHub
 
