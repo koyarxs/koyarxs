@@ -121,20 +121,49 @@ En GitHub desde junio de 2019 · corte al **23 de noviembre de 2026**.
 
 ---
 
+---
+
 ## 🤝 Conversemos
 
-<p align="center">
-  <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/overview/cierre-veltrix.svg" width="100%" alt="YB Veltrix Solutions · Ir al portafolio" /></a>
-</p>
-
-| 🧭 Explorar | 🧩 Qué construyo | 🤝 Conectemos |
-| :--- | :--- | :--- |
-| [Proyectos](#-proyectos-del-portafolio) | [Desarrollo web](https://veltrix.bpyerko.workers.dev/servicios) | [GitHub](https://github.com/koyarxs) |
-| [Mi stack](#-stack-tecnológico) | [Sistemas a medida](https://veltrix.bpyerko.workers.dev/servicios) | [LinkedIn](https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/) |
-| [Sobre mí](#hola-soy-yerko-) | [Integraciones y APIs](#-cómo-trabajo) | [Instagram](https://www.instagram.com/k0yarxs/) |
-| [Trayectoria](#-trayectoria-y-formación) | [Soluciones SaaS](#-proyectos-del-portafolio) | [Contacto](https://veltrix.bpyerko.workers.dev/contacto) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th scope="col">YB Veltrix Solutions</th>
+      <th scope="col">🧭 Explorar</th>
+      <th scope="col">🧩 Qué construyo</th>
+      <th scope="col">🤝 Conectemos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="34%" valign="top">
+        <a href="https://veltrix.bpyerko.workers.dev/"><img src="./assets/projects/veltrix-footer-logo.webp" width="210" alt="YB Veltrix Solutions · Abrir portafolio" /></a><br /><br />
+        Diseño aplicaciones web, plataformas SaaS y sistemas a medida para simplificar el trabajo diario.
+      </td>
+      <td width="22%" valign="top">
+        <a href="#-proyectos-del-portafolio">Proyectos ↗</a><br /><br />
+        <a href="#-stack-tecnológico">Mi stack ↗</a><br /><br />
+        <a href="#hola-soy-yerko-">Sobre mí ↗</a><br /><br />
+        <a href="#-trayectoria-y-formación">Trayectoria ↗</a>
+      </td>
+      <td width="22%" valign="top">
+        <a href="https://veltrix.bpyerko.workers.dev/servicios">Desarrollo web ↗</a><br /><br />
+        <a href="https://veltrix.bpyerko.workers.dev/servicios">Sistemas a medida ↗</a><br /><br />
+        <a href="#-cómo-trabajo">Integraciones y APIs ↗</a><br /><br />
+        <a href="#-proyectos-del-portafolio">Soluciones SaaS ↗</a>
+      </td>
+      <td width="22%" valign="top">
+        <a href="https://github.com/koyarxs"><img src="./assets/overview/social-github.svg" width="18" height="18" alt="" /> GitHub ↗</a><br /><br />
+        <a href="https://www.linkedin.com/in/yerko-andr%C3%A9s-barrera-pantoja-a82821123/"><img src="./assets/overview/social-linkedin.svg" width="18" height="18" alt="" /> LinkedIn ↗</a><br /><br />
+        <a href="https://www.instagram.com/k0yarxs/"><img src="./assets/overview/social-instagram.svg" width="18" height="18" alt="" /> Instagram ↗</a><br /><br />
+        <a href="https://veltrix.bpyerko.workers.dev/contacto">✉️ Contacto ↗</a><br /><br />
+        📍 Valparaíso, Chile
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <strong>Yerko Andrés Barrera Pantoja · YB Veltrix Solutions</strong><br />
-  Valparaíso, Chile · Desarrollo de software
+  Desarrollo de software · Chile
 </p>
