@@ -10,7 +10,8 @@ test('SVG assets do not execute code or load external resources',async()=>{
     const svg=await readFile(path,'utf8');
     assert.ok(svg.startsWith('<svg'),path);
     assert.doesNotMatch(svg,/<script|foreignObject|onload=|javascript:|(?:href|src)=["']https?:/i,path);
-    assert.ok((await stat(path)).size<250_000,path);
+    const embedsOriginalCover = /assets[\\/]overview[\\/]portada-animada\.svg$/.test(path);
+    assert.ok((await stat(path)).size < (embedsOriginalCover ? 1_850_000 : 250_000), path);
   }
 });
 test('static assets load locally and remain within the profile budget',async()=>{
@@ -23,7 +24,7 @@ test('static assets load locally and remain within the profile budget',async()=>
     assert.ok(asset.isFile(), path);
     bytes += asset.size;
   }
-  assert.ok(bytes < 2_000_000, 'Rendered profile assets too heavy: ' + bytes);
+  assert.ok(bytes < 2_500_000, 'Rendered profile assets too heavy: ' + bytes);
 });
 test('Developer World assets have accessible titles, viewBoxes and reduced motion',async()=>{
   const dirs=['banners','characters','illustrations','svg','icons'];
@@ -82,4 +83,16 @@ test('calendar only renders validated counts and escapes dates',()=>{
   assert.match(svg,/&lt;script&gt;/);
   assert.throws(()=>activityCalendar({totalContributions:2,weeks:[{contributionDays:[{contributionCount:-1}]}]},''));
   assert.equal(escapeXml('A&B'),'A&amp;B');
+});
+
+test('animated cover and footer preserve the original artwork', async () => {
+  const cover = await readFile('assets/overview/portada-animada.svg', 'utf8');
+  const footer = await readFile('assets/overview/pie-veltrix.svg', 'utf8');
+  const original = await readFile('assets/overview/portada-full-stack.png');
+  const logo = await readFile('assets/projects/veltrix-footer-logo.webp');
+  assert.deepEqual(Buffer.from(cover.match(/data:image\/png;base64,([A-Za-z\d+/=]+)/)[1], 'base64'), original);
+  assert.deepEqual(Buffer.from(footer.match(/data:image\/webp;base64,([A-Za-z\d+/=]+)/)[1], 'base64'), logo);
+  assert.match(cover, /animation:type 5\.8s/);
+  assert.match(cover, /prefers-reduced-motion:reduce/);
+  assert.match(footer, /<rect width="960" height="248" fill="#101f3f"/);
 });
